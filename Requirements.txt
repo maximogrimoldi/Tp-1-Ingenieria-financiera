@@ -1,0 +1,25 @@
+# --- Ingesta y Procesamiento de Datos ---
+pandas>=2.1.0
+numpy>=1.24.0
+yfinance>=0.2.30          # Para data histórica gratuita
+pandas-datareader>=0.10.0
+pyarrow>=13.0.0           # Para manejo eficiente de archivos Parquet
+
+# --- Análisis Cuantitativo y Backtesting ---
+vectorbt>=0.25.0          # Backtesting de alto rendimiento (event-driven/vectorized)
+quantstats>=0.0.62        # Métricas de desempeño (Sharpe, Drawdown, etc.) [cite: 38]
+scipy>=1.11.0             # Pruebas de robustez y estadística
+statsmodels>=0.14.0       # Para modelos de Value, Momentum y Regresiones
+scikit-learn>=1.3.0       # Señales cuantitativas y ML [cite: 30]
+
+# --- Interfaz de Usuario (GUI y CLI) ---
+streamlit>=1.28.0         # Para la GUI profesional exigida [cite: 48]
+click>=8.1.0               # Para la interfaz de línea de comandos (CLI) [cite: 49]
+plotly>=5.17.0            # Gráficos interactivos para monitoreo [cite: 52]
+
+# --- Conexión con Broker y Ejecución ---
+ib-insync>=0.9.86         # Para conexión con Interactive Brokers (IBKR) [cite: 53]
+python-dotenv>=1.0.0      # Gestión de API Keys y credenciales seguras
+
+# --- Tests de Robustez ---
+arch>=6.0.0               # Para simulaciones y Stress Testing [cite: 42]

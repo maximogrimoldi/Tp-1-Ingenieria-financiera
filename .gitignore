@@ -1,0 +1,94 @@
+# ==========================================
+# 1. Credenciales y Configuración Local (¡CRÍTICO!)
+# ==========================================
+# Nunca subas tus claves de acceso a brokers o APIs
+.env
+.env.local
+config_local.json
+credentials.json
+secrets.yaml
+
+# ==========================================
+# 2. Datos y Bases de Datos
+# ==========================================
+# Evita subir archivos pesados del pipeline de ingesta
+data/raw/
+data/processed/
+*.csv
+*.tsv
+*.dat
+*.parquet
+*.h5
+*.hdf5
+
+# Bases de datos locales (SQL/Redis)
+*.sqlite
+*.sqlite3
+*.db
+dump.rdb
+
+# ==========================================
+# 3. Python y Jupyter Notebooks
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Entornos Virtuales
+venv/
+.venv/
+env/
+.env_python/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ==========================================
+# 4. C++ / Java (Archivos compilados)
+# ==========================================
+# C++
+*.o
+*.out
+*.exe
+*.dll
+*.dylib
+build/
+bin/
+
+# Java
+*.class
+*.jar
+*.war
+.idea/
+out/
+
+# ==========================================
+# 5. Herramientas de IA y Entornos (Cursor, Claude, etc.)
+# ==========================================
+# OJO: Solo ignoramos las configuraciones locales del editor.
+# Los registros de chat y capturas exigidos por el TP SÍ deben subirse.
+.cursor/
+.cursorrules
+.vscode/
+
+# ==========================================
+# 6. Archivos del Sistema Operativo
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==========================================
+# 7. Logs y Reportes Temporales
+# ==========================================
+*.log
+logs/
+backtest_results_temp/
