@@ -43,6 +43,7 @@ env/
 .env_python/
 pip-log.txt
 pip-delete-this-directory.txt
+env_tp_finanzas/
 
 # Jupyter
 .ipynb_checkpoints/
