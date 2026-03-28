@@ -92,4 +92,4 @@ Thumbs.db
 # ==========================================
 *.log
 logs/
-backtest_results_temp/
+backtest_results_temp/.vscode/
